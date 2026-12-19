@@ -1,5 +1,5 @@
 source "https://rubygems.org"
-gem "github-pages", "~> 232"
-gem "minima", "~> 2.5"
+gem "github-pages"
+gem "minima"
 gem "jekyll-sitemap"
 gem "jekyll-seo-tag"
